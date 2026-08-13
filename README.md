@@ -9,7 +9,7 @@ Fuente de los datos: [makeyourstats.com](https://makeyourstats.com/es/football/m
 
 ```bash
 pip install pandas numpy scikit-learn
-python "partido de futbol/prediccion.py"
+python partido_de_futbol/prediccion.py
 ```
 
 ## Nota
